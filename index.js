@@ -10,6 +10,9 @@ app.get('/', (req, res) => {
 })
 
 app.get('/google', (req, res) => {
+    res.send('Welcome to Google ! Dhiraj')
+})
+app.get('/youtube', (req, res) => {
     res.send('Welcome to Youtube ! Dhiraj')
 })
 
