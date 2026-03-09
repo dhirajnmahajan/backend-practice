@@ -1,0 +1,19 @@
+{
+  "name": "learn-backend",
+  "version": "1.0.0",
+  "description": "Backend Practice project",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "node",
+    "backend"
+  ],
+  "author": "dhiraj mahajan",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1"
+  }
+}
