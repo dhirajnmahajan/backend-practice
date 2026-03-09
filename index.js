@@ -13,6 +13,10 @@ app.get('/google', (req, res) => {
     res.send('Welcome to Youtube ! Dhiraj')
 })
 
+app.get('/dhiraj', (req, res) => {
+    res.send("Hello Dhiraj Mahajan")
+})
+
 app.listen(PORT, () => {
     console.log(`Example app is listening on port ${PORT}`);
 
